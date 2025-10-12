@@ -20,5 +20,8 @@
   "homepage": "https://github.com/demo-organisations/my-first-repo#readme",
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
   }
 }
